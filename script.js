@@ -44,6 +44,7 @@ if (quoteForm) {
     ].join('\n');
 
     const url = `https://wa.me/56987572679?text=${encodeURIComponent(text)}`;
+    if (window.gasfiterAds) window.gasfiterAds.contact('quote_whatsapp_open');
     window.open(url, '_blank', 'noopener,noreferrer');
   });
 }
