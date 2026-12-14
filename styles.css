@@ -243,3 +243,48 @@ button { color: inherit; }
 
 /* V4: servicio especializado */
 .tracer-section{background:#edf7fa}.tracer-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}.tracer-layout h2,.tracer-detail h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.1;color:#0b3448;letter-spacing:-.035em;margin:12px 0 18px}.tracer-layout p,.tracer-detail p{color:var(--muted);line-height:1.7}.tracer-signs{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:30px}.tracer-signs h3{margin-bottom:16px;color:#0b3448}.tracer-signs ul{padding-left:22px;line-height:1.8;margin-bottom:15px}.tracer-signs small{color:var(--muted)}.tracer-card{border:2px solid #0876a5;background:#f3fbfd}.tracer-hero-link{display:inline-block;margin:18px 0 0}.tracer-detail{max-width:900px;margin:auto}.tracer-detail .hero-actions{margin:25px 0}.tracer-detail h2{margin:30px 0 12px;color:#0b3448}.tracer-detail ul{padding-left:24px;line-height:1.8}.tracer-detail .faq-list{margin-top:20px}.tracer-detail .tracer-signs{margin:24px 0}.tracer-detail .eyebrow{margin-top:10px}@media(max-width:980px){.tracer-layout{grid-template-columns:1fr;gap:24px}}@media(min-width:981px){.nav-links{gap:16px;font-size:.89rem}}
+
+
+/* V4.1 - Sección de detección de fugas, con imagen lateral */
+#gas-trazador { background: linear-gradient(125deg, #f0f8fb, #fff 88%); }
+#gas-trazador .tracer-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+  gap: clamp(30px, 5vw, 72px);
+  align-items: center;
+}
+#gas-trazador .tracer-copy { min-width: 0; }
+#gas-trazador h2 { font-size: clamp(2.15rem, 3.6vw, 3.35rem); margin: 0 0 18px; }
+#gas-trazador .tracer-signs {
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+  padding: 22px 24px;
+  margin-top: 24px;
+  border-radius: 20px;
+}
+#gas-trazador .tracer-signs h3 { margin-bottom: 10px; font-size: 1.12rem; }
+#gas-trazador .tracer-signs ul { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 7px; line-height: 1.45; }
+#gas-trazador .tracer-signs li { position: relative; padding-left: 25px; }
+#gas-trazador .tracer-signs li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--brand); font-weight: 900; }
+#gas-trazador .tracer-signs small { display: block; font-size: .79rem; line-height: 1.5; }
+#gas-trazador .hero-actions { margin: 24px 0 0; }
+#gas-trazador .tracer-visual { position: relative; min-width: 0; padding: 0 0 26px 0; }
+#gas-trazador .tracer-photo { margin: 0; overflow: hidden; border-radius: 28px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+#gas-trazador .tracer-photo img { width: 100%; height: auto; aspect-ratio: 5 / 5.15; object-fit: cover; object-position: center 42%; }
+#gas-trazador .tracer-photo figcaption { padding: 10px 18px 37px; font-size: .78rem; color: var(--muted); }
+#gas-trazador .tracer-photo-note { position: absolute; right: 14px; left: 14px; bottom: 0; display: flex; align-items: center; gap: 13px; padding: 15px 18px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-soft); }
+#gas-trazador .tracer-note-icon { width: 46px; height: 46px; display: grid; place-items: center; flex: 0 0 auto; background: var(--brand-soft); color: var(--brand-dark); border-radius: 13px; }
+#gas-trazador .tracer-photo-note strong, #gas-trazador .tracer-photo-note span:not(.tracer-note-icon) { display: block; }
+#gas-trazador .tracer-photo-note strong { color: var(--brand-deep); line-height: 1.35; }
+#gas-trazador .tracer-photo-note span:not(.tracer-note-icon) { color: var(--muted); font-size: .8rem; line-height: 1.45; }
+@media (max-width: 900px) {
+  #gas-trazador .tracer-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  #gas-trazador .tracer-visual { width: 100%; max-width: 620px; margin-inline: auto; }
+  #gas-trazador .tracer-photo img { aspect-ratio: 5 / 4; }
+}
+@media (max-width: 680px) {
+  #gas-trazador .tracer-signs { padding: 18px; }
+  #gas-trazador .tracer-photo { border-radius: 22px; }
+  #gas-trazador .tracer-photo-note { left: 9px; right: 9px; padding: 12px; }
+}

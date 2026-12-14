@@ -76,3 +76,8 @@ Cuando GitHub valide el dominio, activa **Enforce HTTPS**.
 ## V4 — Detección de fugas con gas trazador
 
 Nueva sección de inicio, página especializada, formulario y SEO. Conserva CNAME, teléfono, imágenes originales y hosting. Para publicar, copiar el contenido del ZIP a la raíz de main, incluyendo la carpeta deteccion-de-fugas. No se incluyen fotografías nuevas del equipo ni afirmaciones de efectividad garantizada.
+
+
+## V4.1 - Imagen lateral
+
+La sección de gas trazador incluye una fotografía referencial de gasfitería procedente del sitio original. No representa una detección real con gas trazador. Reemplazar `assets/deteccion-fugas.webp` por una fotografía propia del nuevo servicio y actualizar el texto alternativo y el pie de foto en `index.html`.
