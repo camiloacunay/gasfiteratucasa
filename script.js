@@ -33,7 +33,7 @@ if (quoteForm) {
     const message = document.getElementById('message').value.trim();
 
     const text = [
-      'Hola, necesito cotizar un servicio de gasfitería.',
+      service === 'Detección de fugas con gas trazador' ? 'Hola, quisiera cotizar una detección de fugas de agua con gas trazador.' : 'Hola, necesito cotizar un servicio de gasfitería.',
       '',
       `Nombre: ${name}`,
       `Sector: ${sector}`,

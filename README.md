@@ -72,3 +72,7 @@ Cuando GitHub valide el dominio, activa **Enforce HTTPS**.
 2. Confirma si deseas indicar comunas o sectores adicionales además de Talca.
 3. Si cuentas con correo, horario, Google Business Profile o redes sociales, se pueden agregar después.
 4. Las imágenes originales fueron optimizadas a WebP para mejorar carga y rendimiento.
+
+## V4 — Detección de fugas con gas trazador
+
+Nueva sección de inicio, página especializada, formulario y SEO. Conserva CNAME, teléfono, imágenes originales y hosting. Para publicar, copiar el contenido del ZIP a la raíz de main, incluyendo la carpeta deteccion-de-fugas. No se incluyen fotografías nuevas del equipo ni afirmaciones de efectividad garantizada.
