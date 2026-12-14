@@ -30,18 +30,18 @@
     try { localStorage.setItem(key,value); } catch (_) {}
     if (approved()) { init(); window.oaiq('consent',true); measurePage(); }
     else if (initialized) { window.oaiq('consent',false); }
-    panel.hidden = true;
+    panel.remove(); settings.focus();
   }
   const panel = document.createElement('section');
   panel.className = 'ads-consent';
   panel.setAttribute('aria-label','Preferencias de medición publicitaria');
   panel.innerHTML = '<div class="ads-consent-inner"><div><strong>Medición publicitaria opcional</strong><p>Con tu permiso, usamos el píxel de OpenAI para medir visitas y pulsaciones de contacto y evaluar nuestra publicidad. Puedes rechazarlo y seguir utilizando la web y WhatsApp. <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacidad de OpenAI</a>.</p></div><div class="ads-consent-actions"><button type="button" data-choice="yes">Aceptar medición</button><button type="button" data-choice="no">Rechazar</button></div></div>';
-  document.body.prepend(panel);
-  panel.hidden = choice === 'yes' || choice === 'no';
+  // Se agrega el panel solo al abrir las preferencias.
+  panel.hidden = true;
   panel.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.choice)));
   const settings = document.createElement('button');
   settings.type='button'; settings.className='ads-privacy-settings'; settings.textContent='Preferencias de privacidad';
-  settings.addEventListener('click',()=>{panel.hidden=false;panel.scrollIntoView({block:'start'});panel.querySelector('button').focus();});
+  settings.addEventListener('click',()=>{document.body.prepend(panel);panel.hidden=false;panel.scrollIntoView({block:'start'});panel.querySelector('button').focus();});
   (document.querySelector('.footer-bottom') || document.querySelector('footer') || document.body).append(settings);
   // Solo medimos clics; no suponemos que WhatsApp envió un mensaje ni que una llamada fue atendida.
   document.addEventListener('click',event=>{
